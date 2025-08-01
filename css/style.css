@@ -1,0 +1,206 @@
+/* Import font if not loaded via HTML */
+/* @import url('https://fonts.googleapis.com/css2?family=Reed&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fashion+Fetish&display=swap'); */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --pearl-gray: #E2DCDE;
+  --midnight: #0E0E10;
+  --bright-cherry: #BE1D1D;
+  --nineties: #4A75AC;
+  --caramel-brown: #9D7154;
+
+  /* --font-heading: 'Reed', serif;
+  --font-body: 'Fashion Fetish', sans-serif; */
+
+  --font-body: 'Outfit', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--pearl-gray);
+  color: var(--midnight);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--midnight);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.navbar .logo {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Welcome Section */
+.welcome-section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+  align-items: center;
+  gap: 2rem;
+  background-color: var(--pearl-gray);
+}
+
+.welcome-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.welcome-text h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn-explore {
+  display: inline-block;
+  background-color: var(--bright-cherry);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  margin-top: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.welcome-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* About */
+.about-section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* Music Section */
+.music-section {
+  padding: 3rem 2rem;
+  background-color: white;
+  text-align: center;
+}
+
+.music-section h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.music-info {
+  max-width: 800px;
+  margin: auto;
+}
+
+.music-info img {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+/* Artist Section */
+.artists-section {
+  padding: 3rem 2rem;
+  background-color: var(--pearl-gray);
+}
+
+.artists-section h2 {
+  font-family: var(--font-heading);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.5rem;
+}
+
+.artist-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.artist-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--midnight);
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+@media (max-width: 768px) {
+  .welcome-section, .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}
